@@ -15,7 +15,7 @@ EStensaku2 の後継で、決まりはそれぞれ1か所にだけ書く。
 決まりと手順はAI共通で、`AGENTS.md` が入口である。AIによって読み込ませ方だけが違う。
 
 - リポジトリのファイルを読めるAI（コーディング支援型など）：このフォルダを開き、`AGENTS.md` から読ませる。
-- ファイルを添付できるAI：`AGENTS.md`、`docs/手順.md`、`docs/原理.md`、`docs/書き方.md`、`prompts/es_writer.md` と正本を添付する。
+- ファイルを添付できるAI：`AGENTS.md`、`docs/手順.md`、`docs/原理.md`、`docs/書き方.md`、`docs/道具の操作.md`、`prompts/es_writer.md` と正本を添付する。
 - 貼り付けだけのAI：上の順番で中身を貼り、最後に設問と字数を渡す。
 - 字数計測と textlint は、実行できる環境でだけ行う。実行できないAIには、点検していない項目を明記させる。
 
@@ -27,7 +27,8 @@ EStensaku2 の後継で、決まりはそれぞれ1か所にだけ書く。
 | `docs/手順.md` | ES作成の手順 |
 | `docs/議論と採点.md` | 提案役と反論役の議論と採点 |
 | `CLAUDE.md`、`.claude/` | 特定のAI向けの入口。中身は共通ファイルへの参照だけ |
-| `docs/原理.md` | ES記述の原理。なぜかと、どう確かめるか |
+| `docs/原理.md` | ES記述の原理本。サイト群の観点と本人の助言を統合したもの |
+| `docs/道具の操作.md` | 日本語品質向上リポジトリの採用可否と、textlint等の操作 |
 | `docs/書き方.md` | 書き方の点検表。人事が見る観点を含む |
 | `docs/出典.md` | 参考資料の選び方と出典一覧 |
 | `templates/es_facts.md` | 事実の正本の形 |
@@ -52,8 +53,4 @@ EStensaku2 の後継で、決まりはそれぞれ1か所にだけ書く。
 
 ## textlint
 
-`npm install` の後、`npx textlint <file>` で実行する。
-`preset-japanese` を出発点にし、`preset-ai-writing` はAI出力の定型表現を見つける補助として有効にする。
-`preset-ja-technical-writing` は技術文書前提のため、冗長表現や誤用などESでも有効なルールだけを残し、
-弱い表現の警告や表記統一のルールは外してある。理由は `.textlintrc.json` の選択そのものに表れている。
-警告は修正候補であり、自動修正で本人の意味や言い回しを変えない。
+使い方は `docs/道具の操作.md` にある。
