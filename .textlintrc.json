@@ -1,0 +1,41 @@
+{
+  "rules": {
+    "preset-japanese": {
+      "sentence-length": {
+        "max": 100
+      },
+      "max-ten": {
+        "max": 3
+      },
+      "no-mix-dearu-desumasu": {
+        "preferInBody": "である",
+        "preferInHeader": "",
+        "preferInList": "である"
+      }
+    },
+    "preset-ai-writing": true,
+    "preset-ja-technical-writing": {
+      "sentence-length": false,
+      "max-ten": false,
+      "max-kanji-continuous-len": false,
+      "no-mix-dearu-desumasu": false,
+      "ja-no-mixed-period": false,
+      "ja-no-abusage": true,
+      "ja-no-redundant-expression": true,
+      "ja-unnatural-alphabet": false,
+      "no-doubled-joshi": false,
+      "no-dropping-the-ra": true,
+      "no-exclamation-question-mark": true,
+      "no-hankaku-kana": true,
+      "no-invalid-control-character": true,
+      "no-nfd": true,
+      "no-zero-width-spaces": true,
+      "ja-no-weak-phrase": false,
+      "ja-no-successive-word": true,
+      "max-comma": false,
+      "no-unmatched-pair": true,
+      "no-double-negative-ja": false,
+      "arabic-kanji-numbers": false
+    }
+  }
+}

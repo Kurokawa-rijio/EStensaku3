@@ -1,0 +1,14 @@
+{
+  "name": "estensaku3",
+  "private": true,
+  "description": "ESの下書きと添削のための作業場。textlintは生成後の機械的点検に使う。",
+  "scripts": {
+    "lint:text": "textlint"
+  },
+  "devDependencies": {
+    "textlint": "^14.8.0",
+    "textlint-rule-preset-japanese": "^10.0.0",
+    "textlint-rule-preset-ai-writing": "^1.0.0",
+    "textlint-rule-preset-ja-technical-writing": "^12.0.0"
+  }
+}
