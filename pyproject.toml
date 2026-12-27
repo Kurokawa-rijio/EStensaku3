@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "estensaku3"
 version = "0.1.0"
-description = "ESの下書きと添削を Claude Code で行う小さな作業場"
+description = "ESの下書きと添削をどのAIでも行うための小さな作業場"
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
